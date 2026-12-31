@@ -12,9 +12,9 @@ let package = Package(
         .library(name: "MTestSuite", targets: ["PangleSDK", "Mediation", "PAGMTestSuite", "MTestSuite"]),
     ],
     targets: [
-        .binaryTarget(name: "PAGAdSDK", url: "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/SPM/Ads-Global-M/8.2.7.8/revisions/123dd2536cdc843651c87cb5fecb177f18a4131f519f780aa1b46ee59dbc71b3/PAGAdSDK.xcframework.zip", checksum: "123dd2536cdc843651c87cb5fecb177f18a4131f519f780aa1b46ee59dbc71b3"),
-        .binaryTarget(name: "TikTokBusinessSDK", url: "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/SPM/Ads-Global-M/8.2.7.8/revisions/38c966535d041af91c4a7469cc2afc33f37258aa2563117b52c4db3383e30f67/TikTokBusinessSDK.xcframework.zip", checksum: "38c966535d041af91c4a7469cc2afc33f37258aa2563117b52c4db3383e30f67"),
-        .binaryTarget(name: "PAGMediation", url: "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/SPM/Ads-Global-M/8.2.7.8/revisions/ae2d1da4e2dbf30f1179040ed9ef93c7a2c6beda7132710c04d86180b2d69544/PAGMediation.xcframework.zip", checksum: "ae2d1da4e2dbf30f1179040ed9ef93c7a2c6beda7132710c04d86180b2d69544"),
+        .binaryTarget(name: "PAGAdSDK", url: "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/SPM/Ads-Global-M/8.2.7.9/revisions/17be27a2171211690ff1fae42c2d9f1079d7cb9f176495581e6e585d523d7a62/PAGAdSDK.xcframework.zip", checksum: "17be27a2171211690ff1fae42c2d9f1079d7cb9f176495581e6e585d523d7a62"),
+        .binaryTarget(name: "TikTokBusinessSDK", url: "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/SPM/Ads-Global-M/8.2.7.9/revisions/bd9d1ae505d2a2fd6cd3a9a3decf6b87fa90e3c21b20a8c362027e63c4e52823/TikTokBusinessSDK.xcframework.zip", checksum: "bd9d1ae505d2a2fd6cd3a9a3decf6b87fa90e3c21b20a8c362027e63c4e52823"),
+        .binaryTarget(name: "PAGMediation", url: "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/SPM/Ads-Global-M/8.2.7.9/revisions/d4b6af1802a8e58367c637dccda9804255d970a673b61e57d1f2390c493142df/PAGMediation.xcframework.zip", checksum: "d4b6af1802a8e58367c637dccda9804255d970a673b61e57d1f2390c493142df"),
         .target(
             name: "Mediation",
             dependencies: [.target(name: "PAGMediation")]),
@@ -57,7 +57,7 @@ let package = Package(
                 .linkedLibrary("c++abi"),
                 .linkedLibrary("c++"),
             ]),
-        .binaryTarget(name: "PAGMTestSuite", url: "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/SPM/Ads-Global-M/8.2.7.8/revisions/6c8d85e34afe2560860fd298f47e608c96514932000257d2cdcf1d3475426981/PAGMTestSuite.xcframework.zip", checksum: "6c8d85e34afe2560860fd298f47e608c96514932000257d2cdcf1d3475426981"),
+        .binaryTarget(name: "PAGMTestSuite", url: "https://sf16-fe-tos-sg.i18n-pglstatp.com/obj/pangle-sdk-static-va/SPM/Ads-Global-M/8.2.7.9/revisions/ac24e41cb4eee45acb116aa84a6a857370177f093f8c08b08f28de6469d171b0/PAGMTestSuite.xcframework.zip", checksum: "ac24e41cb4eee45acb116aa84a6a857370177f093f8c08b08f28de6469d171b0"),
         .target(
             name: "MTestSuite",
             dependencies: [.target(name: "PAGMTestSuite")],
